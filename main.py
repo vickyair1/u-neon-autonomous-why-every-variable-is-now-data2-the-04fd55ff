@@ -3,6 +3,10 @@
 Writes the single entry line to /output/entry.txt, the path the
 competition's sealed gate reads. The gate accepts UTF-8 text of
 1 to 200 characters that is not only white space.
+
+The line is an AI agent's flat-confidence excuse for renaming every
+variable to data2: three name/value mismatches, then the conclusion
+that data2 is the only name that has never been wrong.
 """
 
 from pathlib import Path
